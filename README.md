@@ -23,7 +23,7 @@ My technical interests include Python, Django, JavaScript, HTML, CSS, database m
 | **Databases** | MySQL, SQLite, SQL, PostgreSQL |
 | **Tools & Technologies** | Git, GitHub, VS Code, DBeaver |
 | **IT Support** | Hardware and Software Troubleshooting, Computer Maintenance |
-| **Other Skills** | Digital Marketing, Graphic Design, Microsoft Office |
+| **Other Skills** | Graphic Design, Microsoft Office |
 | **Soft Skills** | Problem-solving, Communication, Teamwork, Adaptability, Continuous Learning |
 
 ---
