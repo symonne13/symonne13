@@ -36,19 +36,18 @@ A jewellery website showcasing collections, product categories, and custom order
 
 - **Live Website:** [M's Jewellery Store](https://msjewellerystore.vercel.app/)
 
+### 👩‍💻 Personal Portfolio
+
+A personal portfolio website highlighting my technical skills, projects, and journey in technology.
+
+- **Live Website:** [Personal Portfolio](https://my-portfolio-symonne.vercel.app/)
+
 
 ### 🌍 Raw Unwind Safaris
 
 A website for a Kenyan safari and conservation-focused tourism company, showcasing travel experiences and sustainable tourism initiatives.
 
 - **Live Website:** [rawunwindsafaris.com](https://rawunwindsafaris.com/)
-
-
-### 👩‍💻 Personal Portfolio
-
-A personal portfolio website highlighting my technical skills, projects, and journey in technology.
-
-- **Live Website:** [Personal Portfolio](https://my-portfolio-symonne.vercel.app/)
 
 ---
 
