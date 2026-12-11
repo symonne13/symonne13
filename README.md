@@ -30,17 +30,19 @@ My technical interests include Python, Django, JavaScript, HTML, CSS, database m
 
 ## 🌟 Featured Projects
 
+### 💎 M's Jewellery Store
+
+A jewellery website showcasing collections, product categories, and custom order options, with a focus on elegant design and user experience.
+
+- **Live Website:** [M's Jewellery Store](https://msjewellerystore.vercel.app/)
+
+
 ### 🌍 Raw Unwind Safaris
 
 A website for a Kenyan safari and conservation-focused tourism company, showcasing travel experiences and sustainable tourism initiatives.
 
 - **Live Website:** [rawunwindsafaris.com](https://rawunwindsafaris.com/)
 
-### 💎 M's Jewellery Store
-
-A jewellery website showcasing collections, product categories, and custom order options, with a focus on elegant design and user experience.
-
-- **Live Website:** [M's Jewellery Store](https://msjewellerystore.vercel.app/)
 
 ### 👩‍💻 Personal Portfolio
 
